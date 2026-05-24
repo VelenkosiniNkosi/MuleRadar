@@ -1,0 +1,15 @@
+# MuleRadar - Python 3.10, 3.11, 3.12, or 3.13 compatible
+# Unpinned so pip resolves the best version for your Python automatically
+
+fastapi
+uvicorn[standard]
+pydantic
+websockets
+scikit-learn
+numpy
+pandas
+tensorflow
+streamlit
+plotly
+requests
+python-multipart
